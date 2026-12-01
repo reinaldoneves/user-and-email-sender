@@ -2,9 +2,6 @@
 
 A Java Spring Boot application implementing a user registration workflow with email confirmation, password encryption, and account activation.
 
-Credits to [Amigos code](https://www.youtube.com/watch?v=QwQuro7ekvc
-)
-
 This project explores the fundamentals of building a secure registration system, including user persistence, authentication-related security configurations, token-based email verification, and asynchronous email delivery.
 
 ## Features
@@ -185,5 +182,6 @@ This project was developed as a practical study of:
 ## License
 
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See [LICENSE](LICENSE) for details.
-
+Credits to [Amigos code](https://www.youtube.com/watch?v=QwQuro7ekvc
+)
 
